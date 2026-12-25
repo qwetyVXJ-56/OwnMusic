@@ -123,6 +123,10 @@ If music is not heard, this file shows whether the mod actually started a
 track (then the problem is the mixer or volume) or never got that far.
 Turn `debug` off afterwards to stop writing the file.
 
+## Support
+
+For questions, bug reports and suggestions, join our Discord server: https://discord.gg/GTQW9B73Q6. When reporting a problem, please include your Minecraft version, mod loader and `config/ownmusic/debug.log` if available.
+
 ## Building
 
 Requires JDK 8 for 1.12.2 and 1.14.4 - 1.16.5, JDK 16+ for 1.17.1, JDK 17 for 1.18.2 -
